@@ -1,17 +1,22 @@
 #include <stdio.h>
 
 int main() {
-    int c,m;
-    scanf("%d",&c);
-    scanf("%d",&m);
-    for (int i=0; i<c; i++){
-        for(int j=0; j<=m; j++){
-            printf("%d",j);
-            if(j<m){
-                printf(" ");
-            }
+    int A[2][2] = {{1, 2}, {3, 4}};
+    int B[2][2] = {{5, 6}, {7, 8}};
+    int C[2][2];
+
+    for (int i = 0; i < 2; i++) {
+        for (int j = 0; j < 2; j++) {
+            C[i][j] = A[i][j] + B[i][j];
         }
-    printf("\n");
+    }
+
+    printf("A + B =\n");
+    for (int i = 0; i < 2; i++) {
+        for (int j = 0; j < 2; j++) {
+            printf("%4d", C[i][j]);
+        }
+        printf("\n");
     }
     return 0;
 }
