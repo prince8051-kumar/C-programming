@@ -1,49 +1,30 @@
-#include <stdio.h>
+// Online C compiler (editor)
+// Write and run C online using this editor.
 
-int main() {
-    int a[2][3] = {{8,5,9}, {6,6,6};             // one { } per row
-    int b[2][3] = {, 3, 3, 4, 4, 6};                 // filled row by row
-    int c[][3] = {{7, 2, 2}, {6,32,25}, {13, 15, 15}};  // rows counted for us
-    int d[2][3] = {{1}, {7, 5}};                      // missing values become 0
-    int e[2][3] = {0};                                // everything becomes 0
-
-    int crows = sizeof(c) / sizeof(c[0]);
-
-    printf("a:\n");
-    for (int i = 0; i < 2; ++i) {
-        for (int j = 0; j < 3; j++) {
-            printf("%d ", a[i][j]);
+ #include <stdio.h>
+  
+   int main() {
+     int arr[100];
+     int n , key, i;
+       scanf("%d",&n);
+    int found = 0;
+   for (i = 0; i < n; i++) {
+         scanf("%d", &arr[i]);
         }
-        printf("\n");
-    }
+      printf("Enter the number to search: ");
+     scanf("%d", &key);
+        
+ 
+      for (i = 0; i < n; i++) {
+        if (arr[i] == key) {
+              found = 1;
+             break;
+       }
+      }
 
-    printf("d:\n");
-    for (int i = 0; i < 2; i++) {
-        for (int j = 0; j < 3; j++) {
-            printf("%d ", d[i][j]);
-        }
-        printf("\n");
-    }
-
-    printf("e:\n");
-    for (int i = 0; i < 2; i++) {
-        for (int j = 0; j < 2; j++) {
-            printf("%d ", e[i][j]);
-        }
-        printf("\n");
-    }
-
-    printf("b[1][0] = %d\n", b[1][0]);
-    printf("c has %d rows\n", crows);
-
+     if (found == 1) {
+         printf("%d found at index %d (position %d)\n", key, i, i + 1);
+     } else {
+        printf("%d is not present in the array\n", key);    }
     return 0;
-}
-#include <stdio.h>int main() {
-    int a = 5, b = 90, c = 9;
-int wrong = a + b + c / 3;
-int right = (a + b + c) / 3;
-
-printf("wrong average = %d\n", Wrong);
-printf("right average = %d\n", Right);
-return 0;
-}
+  }
