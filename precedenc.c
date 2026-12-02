@@ -11,7 +11,7 @@
    for (i = 0; i < n; i++) {
          scanf("%d", &arr[i]);
         }
-      printf("Enter the number to search: ");
+      printf("Enter the number  ");
      scanf("%d", &key);
         
  
