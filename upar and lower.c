@@ -22,9 +22,9 @@ int main() {
         n = n / 5;
 
     if (n == 1)
-        printf("Ugly Number");
+        printf("Ugly ");
     else
-        printf("Not an Ugly Number");
+        printf("Not an Ugly ");
 
     return 0;
 }
