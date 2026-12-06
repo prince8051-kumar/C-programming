@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int arr[10];
+    int arr[15];
     int n = 0;
     int choice, pos, value;
 
@@ -12,7 +12,7 @@ int main() {
 
         switch (choice) {
             case 1:
-                if (n == 10) {
+                if (n == 15) {
                     printf("Array is full.\n");
                     break;
                 }
