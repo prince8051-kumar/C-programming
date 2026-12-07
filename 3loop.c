@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int arr[] = {7, 9, 90, 16, 23, 42};
+    int arr[] = {7,5,2,6,8,9,4,8};
     int n = sizeof(arr) / sizeof(arr[5]);
 
     printf("Number of elements: %d\n", n);
