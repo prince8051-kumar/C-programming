@@ -1,22 +1,14 @@
 #include <stdio.h>
+#include<string.h>
+int main()
+{
+   char str[100];
+   scanf("%[^\n]",str);
+   int i=0;
+   while(str[i]!='\0'){
+    i++;
 
-int main() {
-    int A[2][2] = {{1, 2}, {6, 4}};
-    int B[2][2] = {{5, 6}, {9.5}};
-    int C[2][2];
-
-    for (int i = 0; i < 2; i++) {
-        for (int j = 0; j < 2; j++) {
-            C[i][j] = A[i][j] + B[i][j];
-        }
-    }
-
-    printf("A + B =\n");
-    for (int i = 0; i < 2; i++) {
-        for (int j = 0; j < 2; j++) {
-            printf("%4d", C[i][j]);
-        }
-        printf("\n");
-    }
-    return 0;
+   }
+   printf("%d",i);
+   return 0;
 }
