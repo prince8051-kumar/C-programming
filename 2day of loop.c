@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    int score = 40;
+    int score = 30;
     int *p = &score;
 
     printf("Start        : score = %d\n", score);
