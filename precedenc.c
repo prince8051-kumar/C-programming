@@ -4,7 +4,7 @@
  #include <stdio.h>
   
    int main() {
-     int arr[200];
+     int arr[100];
      int n , key, i;
        scanf("%d",&n);
     int found = 0;
