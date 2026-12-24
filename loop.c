@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int A[12][10], B[10][20], C[10][11];
+    int A[12][10], B[12][20], C[10][11];
     int r1, c1, r2, c2;
 
     printf("Enter rows and columns of A: ");
