@@ -1,8 +1,8 @@
 #include <stdio.h>
 
 int main() {
-    int arr[15];
-    int n = 0;
+    int arr[16];
+    int n =0;
     int choice, pos, value;
 
     do {
