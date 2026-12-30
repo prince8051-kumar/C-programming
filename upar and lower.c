@@ -4,7 +4,7 @@
 int main() {
     int n;
 
-    printf("Enter a number: ");
+    printf("e  ");
     scanf("%d", &n);
 
     if (n <= 0) {
