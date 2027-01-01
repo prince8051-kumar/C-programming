@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int arr[16];
+    int arr[15];
     int n =0;
     int choice, pos, value;
 
